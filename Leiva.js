@@ -1,7 +1,10 @@
 const alumnos = [
   { nombre: "Juan", edad: 20 },
   { nombre: "María", edad: 22 },
+  { nombre: "Ramiro", edad: 23},
 ]
+
+alumnos.sort(a, b) (a = ${alumno.nombre}, b =${alumno.nombre}, localCompare(a, b))  //creo que asi era//
 
 function mostrarAlumnos() {
   console.log("Lista de alumnos:");
